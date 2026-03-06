@@ -1,0 +1,8 @@
+print("Thor's Walk in the Park: a Mad Lib.")
+print("Welcome! You are about to play a fantastic word game. I will ask you for nouns, verbs, adjectives, proper nouns and adverbs. Using those words I will create an unexpected story for you!")
+input1=input("Enter a noun")
+input2=input("Enter a number")
+input3=input("Enter a place")
+input4=input("Enter an adjective")
+input5=input("Enter a verb")
+print("Thor's Walk: Thor, the golden doodle dog, decided to take a nice morning walk in the woods. He was walking along when all of a sudden he heard a rustle, he ran into an" + " " + str(input4)+ " " +str(input1) + "!  Terrified, he ran away as fast as he could, probably at" + " " + str((int(input2)*4))+ " " + "mph. But in his escape, he got lost, and he was stuck at" + " " + str(input3) + ". Not knowing what to do he" + " " + str(input5) + ", but that did not help him. Instead he barked out for help and wandered around. Eventually, he smelled the wafting smell of chicken coming from his owner's house! He scampered all the way home. Thor had a successful walk.")

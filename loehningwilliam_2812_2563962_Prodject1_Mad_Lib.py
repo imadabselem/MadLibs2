@@ -1,0 +1,15 @@
+print("This is a Mad Lib, I will be asking you to input various nouns,verbs,adjectives and other parts of speech to create a hopefuly funny story for you.")
+
+propperNounMC = input("Could you give me a propper noun? ")
+place1 = input("Could you give me the name of a place? ")
+vehical = input("Could you give me the name of a vehical? Can be the name of something and not just a vehical. ")
+adjective1 = input("Could you give me an adjective that is positive? ")
+propperNounInterview = input("Could you give me a proper noun? ")
+number1 = input("Could you give me a number? ")
+adjective2 = input("Could you give me an inquisitive ajdective? ")
+verb1 = input("Could you give me a verb? ")
+adjective3 = input("Could you give me a very intense ajdective? ")
+emotion1 = input("Could you give me an emotion? ")
+adjective4 = input("Could you give me just a regular adjective ajdective")
+
+print(propperNounMC + " hasn't been doing well financialy, so he decided to get a job at " + place1 + ", but " + propperNounMC + " was late to his/her first interview! " + propperNounMC+ " decided to take a "+ vehical + " to get to the interview as fast as posible. When he/she got there he/she found out that the interviewer took the " + vehical + " to get there, " + adjective1 + "! " + propperNounMC + " wasn't late! At the interview, interviewer " + propperNounInterview + " asked " +str(int(number1) * 5) + " " + adjective2 + " questions. To impress " + propperNounInterview + " " + propperNounMC + " decided to " + verb1 + ". This made " + propperNounInterview + " very " + adjective3 + ". After " + propperNounMC + "'s best efforts it wasn't enough, and so " + propperNounInterview + " ended the interview. This made " + propperNounMC + " very " + emotion1 + ". Thus " + propperNounMC + " went back to his/her " + adjective4 + " life.")

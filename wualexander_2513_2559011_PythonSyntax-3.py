@@ -1,0 +1,22 @@
+print("Welcome to Mad Lib\nThis is my take on the Mad Lib game.\nI will ask you various questions\nFrom those I will make a masterpiece.\nOne so great that even ShakeSpeare would take notes\n\n\nLets start")
+
+name = input("Whats your name: ")
+FavoriteTeacher = input("Whose your favorite teacher: ")
+FavoriteDrink = input("Whats your favorite drink: ")
+FavoriteColor = input("Whats your favorite Color: ")
+DrinkAdjective = input("Whats a word to describe a snail: ")
+Age = int(input("How old are you: "))
+JimAdjectiveOne = input("How would you describe your coding teacher: ")
+JimAdjectiveTwo = input("How would you describe your parents: ")
+JimAdjectiveThree = input("How would you describe your best friend: ")
+School = input("Name a School: ")
+Vehicle = input("What vehicle would you use to travel to California: ")
+PartyType = input("Whats your favorite Video Game: ")
+Saying = input("What would you say after stubbing your toe: ")
+Outfit = input("What would your halloween costume be: ")
+Power = input("If you had one superpower what would it be: ")
+FoodStore = input("Whats your favorite food chain: ")
+Object = input("Whats your favorite toy: ")
+
+
+print("\n\n\nOnce upon a time, the great " + name + " woke up and realized that they were late for school. " "How despicable, " + name + " could never miss school, nonetheless their favorite " + FavoriteTeacher + "’s class. Thus, " + name + " jumped out of bed, put on a " + Outfit + " and rushed off to school. " "Along the way, " + name + " bought a " + FavoriteColor + ", " + DrinkAdjective + " " + FavoriteDrink + " from their nearby " + FoodStore + " and went on their journey.\n\n" "10…9…8 minutes.\n\n" "The time was running out, and our brave hero was about to ruin their perfect track record. " "Ohh, what a horrible thought, how horrendous. " + name + " could not fathom such a thought, but all hope was lost.\n" "Or was it?\n\n" "Just then, Jim, " + name + "’s " + JimAdjectiveOne + ", " + JimAdjectiveTwo + ", and " + JimAdjectiveThree + " friend, came to the rescue. Out of a " + Vehicle + ", Jim, with his immense " + Power + ", threw a bike to our protagonist. Hope was regained, and " + name + " pedaled their heart out.\n\n" "6…5…4 minutes.\n\n" "The school was in sight, but the " + FavoriteDrink + " relapse occurred. Our hero now had the uncontrollable urge to buy " + str(Age * 2) + " more " + FavoriteDrink + " and chug them all. But they resisted such urges. " "What honor, what grit. And so, our hero pedaled faster, farther.\n" "3 minutes until school started, 2 minutes until school started. Our hero was so close — " + School + " was just in sight. But then… WHACK! Our protagonist was hit by a … " + Object + "?\n\n" "On this peculiar " + Object + " read: " + PartyType + " Party today, SATURDAY.\n" "\"What the " + Saying + "\" screamed our hero.\n" "All along, it was Saturday, and our hero was pushing toward nothing. Man, what a drag. " "Maybe " + name + " should have paid more attention when they saw Jim in his " + Vehicle + " while running to school, since they usually go to school together. Oh well, " + name + " now had to go all the way back in their " + Outfit + " to their house. " "Man, thank goodness that’s not us, right… " + name)
